@@ -1,0 +1,1 @@
+Login will have option for three user to select on the basis of their role and a login page for student on same 
